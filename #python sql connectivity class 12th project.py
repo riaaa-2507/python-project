@@ -53,6 +53,7 @@ DELETING-5""")
                 for i in data:
                     if name in i:
                         print(i)
+                        break
                 print('==============================')
                 else:
                     print('no such record in the table')
@@ -82,11 +83,13 @@ DELETING-5""")
                 cursor.execute(query)
                 data=cursor.fetchall()
                 fragnance=input('enter soap fragnance:')
+                found=False
                 for row in data:
                     if fragnance in row:
                         print(row)
+                        found=True
                 print('=============================')
-                else:
+                if not found:
                     print('no such record in the table')
             else:
                 print('INVALID CHOICE')
