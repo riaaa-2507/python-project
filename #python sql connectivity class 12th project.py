@@ -1,6 +1,6 @@
 #python sql connectivity class 12th project code
 import mysql.connector as my #type:ignore
-con=my.connect(host='localhost',user='root',password='DISHADISHA',database='MAGICMART')
+con=my.connect(host='localhost',user='root',password='129320',database='MAGICMART')
 if con.is_connected()==False:
     print('Error connecting to mysql database')
 cursor=con.cursor()
